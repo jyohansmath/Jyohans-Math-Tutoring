@@ -1,0 +1,390 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jyohan Math Tutoring</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f5f7fb;
+      color: #1f2937;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #0f172a;
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      max-width: 700px;
+      margin: 0 auto 25px;
+      color: #dbeafe;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #facc15;
+      color: #0f172a;
+      padding: 12px 22px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #eab308;
+    }
+
+    nav {
+      background: white;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav a {
+      margin: 0 12px;
+      color: #0f172a;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #2563eb;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 55px 20px;
+    }
+
+    h2 {
+      color: #0f172a;
+      margin-bottom: 20px;
+      font-size: 2rem;
+      text-align: center;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 14px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+      margin-bottom: 20px;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      text-align: center;
+    }
+
+    .stat-box {
+      background: white;
+      padding: 25px;
+      border-radius: 14px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    }
+
+    .stat-box h3 {
+      font-size: 2rem;
+      color: #2563eb;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .subject {
+      background: white;
+      padding: 18px;
+      border-left: 5px solid #2563eb;
+      border-radius: 10px;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+      font-weight: bold;
+    }
+
+    ul {
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .contact {
+      text-align: center;
+      background: #0f172a;
+      color: white;
+      border-radius: 16px;
+      padding: 35px 20px;
+    }
+
+    .contact p {
+      margin-bottom: 15px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+      color: #cbd5e1;
+      font-size: 0.9rem;
+    }
+
+    #topBtn {
+      display: none;
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      background: #2563eb;
+      color: white;
+      border: none;
+      padding: 12px 15px;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 18px;
+    }
+
+    #topBtn:hover {
+      background: #1d4ed8;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 6px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header id="home">
+    <h1>Jyohan Math Tutoring</h1>
+    <p>
+      Helping students build confidence in mathematics through clear,
+      patient, and step-by-step online lessons.
+    </p>
+    <a href="#contact" class="btn">Contact Me</a>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#subjects">Subjects</a>
+    <a href="#style">Teaching Style</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section>
+    <div class="stats">
+      <div class="stat-box">
+        <h3>5+</h3>
+        <p>Years of Tutoring Experience</p>
+      </div>
+
+      <div class="stat-box">
+        <h3>8,000+</h3>
+        <p>Online Teaching Hours</p>
+      </div>
+
+      <div class="stat-box">
+        <h3>1-on-1</h3>
+        <p>Personalized Online Lessons</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+      <p>
+        Hello! I am Jyohan, an online mathematics tutor with more than
+        five years of tutoring experience and over 8,000 teaching hours.
+        I help students understand mathematics by explaining lessons in a
+        simple, clear, and step-by-step way.
+      </p>
+      <br>
+      <p>
+        My goal is to help students become more confident in solving math
+        problems, especially in algebra, middle school math, and calculus.
+      </p>
+    </div>
+  </section>
+
+  <section id="subjects">
+    <h2>Subject Strong Points</h2>
+    <div class="grid">
+      <div class="subject">Middle School Math</div>
+      <div class="subject">Algebra 1</div>
+      <div class="subject">Algebra 2</div>
+      <div class="subject">Differential Calculus</div>
+      <div class="subject">Integral Calculus</div>
+    </div>
+  </section>
+
+  <section id="topics">
+    <h2>Sample Lesson Topics</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Algebra</h3>
+        <ul>
+          <li>Linear Equations</li>
+          <li>Systems of Equations</li>
+          <li>Factoring</li>
+          <li>Quadratic Equations</li>
+          <li>Functions and Graphs</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Calculus</h3>
+        <ul>
+          <li>Limits</li>
+          <li>Derivatives</li>
+          <li>Applications of Derivatives</li>
+          <li>Basic Integration</li>
+          <li>Applications of Integration</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Middle School Math</h3>
+        <ul>
+          <li>Fractions and Decimals</li>
+          <li>Ratios and Proportions</li>
+          <li>Percentages</li>
+          <li>Basic Geometry</li>
+          <li>Word Problems</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="style">
+    <h2>Teaching Style</h2>
+    <div class="card">
+      <ul>
+        <li>Clear and patient explanations</li>
+        <li>Step-by-step problem solving</li>
+        <li>Simple examples before difficult exercises</li>
+        <li>Focus on understanding, not memorization</li>
+        <li>Encourages students to solve independently</li>
+        <li>Uses online whiteboard and screen sharing</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="card">
+      <h3>Bachelor of Science in Civil Engineering</h3>
+      <p>Undergraduate Degree — 4th Year Level</p>
+      <br>
+      <p>
+        My civil engineering background helped me build a strong foundation
+        in algebra, calculus, problem solving, and analytical thinking.
+      </p>
+    </div>
+  </section>
+
+  <section id="availability">
+    <h2>Lesson Availability</h2>
+    <div class="card">
+      <p>I am available for:</p>
+      <ul>
+        <li>Regular weekly math lessons</li>
+        <li>Homework assistance</li>
+        <li>Exam preparation</li>
+        <li>Long-term tutoring support</li>
+        <li>Middle school, high school, and college-level math support</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact">
+      <h2 style="color:white;">Contact Me</h2>
+      <p>
+        Interested in online math tutoring? You may contact me through my
+        OnlineJobs.ph profile.
+      </p>
+      <a href="#" class="btn">Message Me</a>
+      <p style="margin-top: 15px; font-size: 0.9rem;">
+        Replace this button link with your OnlineJobs.ph profile link.
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Jyohan Math Tutoring. All rights reserved.</p>
+  </footer>
+
+  <button id="topBtn" onclick="goTop()">↑</button>
+
+  <script>
+    const topBtn = document.getElementById("topBtn");
+
+    window.onscroll = function () {
+      if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+        topBtn.style.display = "block";
+      } else {
+        topBtn.style.display = "none";
+      }
+    };
+
+    function goTop() {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    }
+
+    document.querySelectorAll("nav a").forEach(link => {
+      link.addEventListener("click", function(e) {
+        e.preventDefault();
+
+        const target = document.querySelector(this.getAttribute("href"));
+
+        target.scrollIntoView({
+          behavior: "smooth"
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
+
